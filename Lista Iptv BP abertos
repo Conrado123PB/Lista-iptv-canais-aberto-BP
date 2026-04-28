@@ -1,0 +1,79 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 839
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/839.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 840
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/840.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 841
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/841.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 842
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/842.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 843
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/843.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 844
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/844.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 845
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/845.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 846
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/846.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 847
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/847.ts
+
+#EXTINF:-1 group-title="Canais Abertos",Canal 848
+http://painel.tvdigitalsbl.net:8081/live/netiptv482/482/848.ts
+
+#EXTINF:-1 group-title="TV Aberta",RedeTV
+http://evp.mm.uol.com.br:1935/redetv1/redetv1/live.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",Globo HD
+http://200.194.238.226:5000/live/x16t_rbs/playlist.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",Globo MG
+http://31.204.153.115:8081/live/globok/playlist.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",Globo Nordeste
+http://213.163.65.9:8081/live/globok/chunks.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",TV Educativa
+http://38.96.175.108:1935/tveducativa/tveducativa/live.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",Band
+http://200.194.238.226:5000/live/x16t_band/playlist.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",TV Gazeta
+http://163.172.41.217:8081/loadbalance/33634926393838143655/playlist.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",TV Brasil
+http://ebcremuxlive-live.hls.adaptive.level3.net/manifests/ebcremuxlive-ebctvnbr
+
+#EXTINF:-1 group-title="TV Aberta",TV Cultura
+http://ptbrvirtual.no-ip.net:8000/live/iptvwordline@gmail.com/vslQGgoOWA/655.ts
+
+#EXTINF:-1 group-title="TV Aberta",SBT (stream alternativo)
+http://gbbrlive2.sambatech.com.br/liveevent/sbtabr_8fcdc5f0f8df8d4de56b22a2c6660
+
+#EXTINF:-1 group-title="Outros",TV Vitória
+http://tvvitoria.viacast.tv/livepl/tvvitoria_3_original.m3u8
+
+#EXTINF:-1 group-title="Outros",TV Guará
+http://v1.fabricahost.com.br/tvguara/tvguara/live.m3u8
+
+#EXTINF:-1 group-title="Outros",TV Câmara
+http://stream2.camara.leg.br:80/tv1/manifest.m3u8
+
+#EXTINF:-1 group-title="Notícias",ABC News
+http://abclive.abcnews.com/i/abc_live4@136330/index_1200_av-b.m3u8
+
+#EXTINF:-1 group-title="Notícias",Euronews PT
+http://fr-par-iphone-1.cdn.hexaglobe.net/streaming/euronews_ewns/ipad_pt.m3u8
+
+#EXTINF:-1 group-title="Notícias",Bloomberg
+http://cdn3.videos.bloomberg.com/btv/us/master.m3u8
